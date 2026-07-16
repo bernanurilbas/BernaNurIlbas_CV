@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berna Nur İlbaş - Özgeçmiş</title>
+  <style>
+    /* CSS Design for Berna Nur İlbaş CV Page */
+
+    :root {
+      --primary-blue: #1a73e8;
+      /* Elegant premium blue matching the original Kaya color */
+      --text-dark: #1a1a1a;
+      --text-medium: #4a4a4a;
+      --text-muted: #718096;
+      --bg-light: #f8f9fa;
+      --border-light: #e2e8f0;
+      --font-serif: 'Playfair Display', Georgia, Cambria, "Times New Roman", Times, serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --page-width: 210mm;
+      --page-height: 297mm;
+    }
+
+    /* Reset and Base Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--text-dark);
+      background-color: #f4f3eb;
+      /* Uniform warm beige background */
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Page Container (Web Preview) */
+    .resume-container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      background-color: #f4f3eb;
+    }
+
+    /* Individual Page Sections (Fluid on screen) */
+    .resume-page {
+      width: 100%;
+      background-color: #f4f3eb;
+      margin-bottom: 40px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header Section */
+    .resume-header {
+      margin-bottom: 25px;
+    }
+
+    .candidate-name {
+      font-family: var(--font-serif);
+      font-size: 3rem;
+      font-weight: 700;
+      color: #0d1b2a;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: 12px;
+    }
+
+    .candidate-name .accent-italic {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 700;
+      color: var(--primary-blue);
+    }
+
+    .candidate-title {
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+
+    .header-divider {
+      border: none;
+      border-top: 3px solid #1a1a1a;
+      margin: 15px 0 20px 0;
+    }
+
+    /* Contact bar links and email button */
+    .contact-bar {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 8px;
+    }
+
+    .social-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid var(--border-light);
+      border-radius: 3px;
+      padding: 6px 12px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    #link-linkedin {
+      background-color: #0e68ce;
+      /* Vibrant LinkedIn Blue */
+      color: #ffffff;
+      border-color: #0e68ce;
+    }
+
+    #link-linkedin:hover {
+      background-color: #0056b3;
+      border-color: #0056b3;
+    }
+
+    #link-linkedin .social-icon {
+      color: #ffffff;
+    }
+
+    #link-github {
+      background-color: #171515;
+      /* Solid GitHub Black */
+      color: #ffffff;
+      border-color: #171515;
+    }
+
+    #link-github:hover {
+      background-color: #000000;
+      border-color: #000000;
+    }
+
+    #link-github .social-icon {
+      color: #ffffff;
+    }
+
+    .social-icon {
+      flex-shrink: 0;
+      transition: color 0.2s ease;
+    }
+
+    .email-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid #d1d5db;
+      border-radius: 3px;
+      padding: 6px 12px;
+      background-color: #eeeeee;
+      /* Light grey button */
+      color: var(--text-dark);
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .email-button:hover {
+      background-color: #e2e8f0;
+      border-color: #cbd5e1;
+    }
+
+    .email-icon {
+      color: var(--text-muted);
+    }
+
+    /* Main content areas */
+    .resume-main {
+      flex-grow: 1;
+    }
+
+    /* Section design styling */
+    .resume-section {
+      margin-bottom: 35px;
+    }
+
+    .section-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border-light);
+      padding-bottom: 6px;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+
+    .section-content {
+      padding-left: 5px;
+    }
+
+    .section-content p {
+      font-size: 0.95rem;
+      color: var(--text-medium);
+      text-align: justify;
+      line-height: 1.6;
+    }
+
+    /* Timeline Layout for Education and Experience */
+    .timeline-item {
+      display: flex;
+      margin-bottom: 25px;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-date {
+      width: 160px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      flex-shrink: 0;
+      padding-top: 2px;
+    }
+
+    .timeline-details {
+      flex-grow: 1;
+    }
+
+    .item-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 4px;
+    }
+
+    .item-organization {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--primary-blue);
+      margin-bottom: 6px;
+    }
+
+    .item-meta {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .item-description {
+      font-size: 0.95rem;
+      color: var(--text-medium);
+      text-align: justify;
+      margin-top: 6px;
+    }
+
+    /* Project Card layout (Bitirme Projesi style) */
+    .project-card {
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 24px;
+      background-color: #ffffff;
+    }
+
+    .project-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 6px;
+    }
+
+    .project-meta {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-top: -2px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .project-description {
+      font-size: 0.95rem;
+      color: var(--text-medium);
+      text-align: justify;
+      line-height: 1.6;
+    }
+
+    .tech-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 18px 0;
+    }
+
+    .tech-tag {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border-light);
+      border-radius: 4px;
+      padding: 5px 12px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--text-medium);
+    }
+
+    .project-actions {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .action-link {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .action-link:hover:not(.disabled) {
+      color: var(--primary-blue);
+    }
+
+    .action-link.disabled {
+      color: #cbd5e1;
+      cursor: not-allowed;
+    }
+
+    .action-btn-demo {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid var(--text-dark);
+      border-radius: 4px;
+      padding: 6px 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .action-btn-demo:hover {
+      background-color: var(--text-dark);
+      color: #ffffff;
+    }
+
+    /* Skills Category 2x2 Grid Layout */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    .skills-category {
+      margin-bottom: 10px;
+    }
+
+    .category-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .skills-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .skill-tag {
+      background-color: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 4px;
+      padding: 5px 12px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text-medium);
+    }
+
+    /* Languages Progress Bar layout */
+    .lang-row {
+      display: flex;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .lang-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .lang-name {
+      width: 100px;
+      font-weight: 600;
+      color: var(--text-dark);
+      font-size: 0.95rem;
+    }
+
+    .lang-progress-bar {
+      flex-grow: 1;
+      max-width: 200px;
+      height: 4px;
+      background-color: #e2e8f0;
+      border-radius: 2px;
+      margin: 0 30px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .lang-progress {
+      height: 100%;
+      background-color: var(--primary-blue);
+      border-radius: 2px;
+    }
+
+    .lang-level {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    /* Footer Section */
+    .resume-footer {
+      margin-top: auto;
+      padding-top: 20px;
+    }
+
+    .footer-divider {
+      border: none;
+      border-top: 1px solid var(--border-light);
+      margin-bottom: 15px;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* Responsive styles for mobile screen view */
+    @media (max-width: 820px) {
+      body {
+        background-color: #ffffff;
+      }
+
+      .resume-container {
+        padding: 0;
+      }
+
+      .resume-page {
+        width: 100%;
+        min-height: auto;
+        box-shadow: none;
+        padding: 20px;
+        margin-bottom: 0;
+      }
+
+      .timeline-item {
+        flex-direction: column;
+      }
+
+      .timeline-date {
+        width: 100%;
+        margin-bottom: 5px;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .contact-bar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .project-actions {
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+    }
+
+    /* Strict A4 Print-specific styles */
+    @media print {
+      @page {
+        size: A4;
+        margin: 0;
+        /* Let page container padding decide content margins */
+      }
+
+      body {
+        background-color: #ffffff;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .resume-container {
+        padding: 0;
+      }
+
+      .resume-page {
+        width: 210mm;
+        height: 297mm;
+        margin: 0;
+        box-shadow: none;
+        page-break-after: always;
+        page-break-inside: avoid;
+        padding: 20mm;
+        /* Consistent margins on paper */
+        background-color: #ffffff !important;
+        /* Force white background on paper */
+      }
+
+      /* Prevent page 2 from spilling or breaking in bad spots */
+      .resume-section {
+        page-break-inside: avoid;
+      }
+
+      .timeline-item {
+        page-break-inside: avoid;
+      }
+
+      .project-card {
+        page-break-inside: avoid;
+      }
+
+      .skills-category {
+        page-break-inside: avoid;
+      }
+
+      /* Make sure links are printed nicely without hover colors */
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      /* Custom styling override to maintain visual aesthetics when printing */
+      .tech-tag,
+      .skill-tag {
+        background-color: #f8f9fa !important;
+        border: 1px solid #e2e8f0 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .email-button {
+        background-color: #ffffff !important;
+        border: 1px solid #e2e8f0 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .lang-progress-bar {
+        background-color: #e2e8f0 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .lang-progress {
+        background-color: var(--primary-blue) !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+  <!-- Google Fonts: Playfair Display for Name, Inter for Body and Details -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <div class="resume-container">
+
+    <!-- PAGE 1 -->
+    <div class="resume-page" id="page-1">
+      <header class="resume-header">
+        <h1 class="candidate-name">Berna Nur <span class="accent-italic">İlbaş</span></h1>
+        <div class="candidate-title">BİLGİSAYAR PROGRAMCILIĞI &bull; 2. SINIF ÖĞRENCİSİ</div>
+        <hr class="header-divider">
+
+        <div class="contact-bar">
+          <div class="social-links">
+            <a href="https://linkedin.com/in/bernanurilbas" target="_blank" class="social-link" id="link-linkedin">
+              <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect width="4" height="12" x="2" y="9" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/bernanurilbas" target="_blank" class="social-link" id="link-github">
+              <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                <path d="M9 18c-4.51 2-5-2-7-2" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+          <a href="mailto:bernanurilbas@gmail.com" class="email-button" id="btn-email">
+            <svg class="email-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <span>bernanurilbas@gmail.com</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="resume-main">
+        <!-- HAKKIMDA -->
+        <section class="resume-section" id="section-about">
+          <h2 class="section-title">HAKKIMDA</h2>
+          <div class="section-content">
+            <p>
+              İstanbul Üniversitesi AUZEF Bilgisayar Programcılığı 2. sınıf öğrencisiyim. Öğrenmeye ve kendimi
+              geliştirmeye açığım. Çalışmayı ve üretmeyi seviyorum.
+              Planlama yapmayı ve düzenli çalışmayı sevdiğim için takım çalışmalarına kolay uyum sağlarım.
+              Lise eğitimimden gelen temel yazılım ve tasarım bilgimi, üniversite eğitimim ve
+              geliştirdiğim modern web projeleri ile pekiştirerek sektörde kendime sağlam bir yer edinmeyi hedefliyorum.
+            </p>
+          </div>
+        </section>
+
+        <!-- EĞİTİM -->
+        <section class="resume-section" id="section-education">
+          <h2 class="section-title">EĞİTİM</h2>
+          <div class="section-content">
+
+            <div class="timeline-item">
+              <div class="timeline-date">2024 — Hâlen</div>
+              <div class="timeline-details">
+                <h3 class="item-title">Bilgisayar Programcılığı, Önlisans</h3>
+                <div class="item-organization">İstanbul Üniversitesi AUZEF</div>
+                <p class="item-meta">2. Sınıf Öğrencisi &bull; Açık ve Uzaktan Eğitim Fakültesi</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-date">Mayıs — Tem 2026</div>
+              <div class="timeline-details">
+                <h3 class="item-title">Frontend Developer Eğitimi</h3>
+                <div class="item-organization">SOFTİTO</div>
+                <p class="item-meta">Online Eğitim: 4 Mayıs - 22 Mayıs 2026 (3,5 Hafta) &bull; Yüz Yüze Eğitim: 4
+                  Haziran - 10 Temmuz 2026 (6 Hafta)</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-date">2020 — 2024</div>
+              <div class="timeline-details">
+                <h3 class="item-title">Bilişim Teknolojileri / Yazılım Geliştirme</h3>
+                <div class="item-organization">Rüştü Akın Mesleki Ve Teknik Anadolu Lisesi</div>
+                <p class="item-meta">Mezun (07.06.2024)</p>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- DENEYİM -->
+        <section class="resume-section" id="section-experience">
+          <h2 class="section-title">DENEYİM</h2>
+          <div class="section-content">
+
+            <div class="timeline-item">
+              <div class="timeline-date">Eyl 2023 — Haz 2024</div>
+              <div class="timeline-details">
+                <h3 class="item-title">Bilgi İşlem Stajyeri</h3>
+                <div class="item-organization">İSBAK A.Ş. &mdash; İstanbul</div>
+                <p class="item-description">
+                  Bilgi işlem departmanına bağlı dijital arşiv bölümünde tüm fiziksel belgelerin dijital ortama
+                  aktarılması ve
+                  arşivlenmesi süreçlerini yürüttüm. Departman bünyesinde donanım ve ağ altyapı destek çalışmalarına
+                  katılarak
+                  kablolama (RJ45 konnektör montajı), bilgisayar kasası bakımı, temizliği ve genel donanım bakım-onarım
+                  işlemlerini gerçekleştirdim.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- PAGE 2 -->
+    <div class="resume-page" id="page-2">
+      <main class="resume-main">
+        <!-- ÖNE ÇIKAN PROJE (Bitirme Projesi stili) -->
+        <section class="resume-section" id="section-project">
+          <h2 class="section-title">ÖNE ÇIKAN PROJE</h2>
+          <div class="section-content">
+            <div class="project-card">
+              <h3 class="project-title">Snapmatch — Event AI Photo Finder</h3>
+              <div class="project-meta">5 Kişilik Grup Projesi</div>
+              <p class="project-description">
+                Büyük ölçekli organizasyonlarda (düğün, kurumsal etkinlik, mezuniyet, festival vb.) çekilen binlerce
+                fotoğraf arasından katılımcıların kendi fotoğraflarını yapay zeka yüz eşleştirme teknolojisiyle
+                saniyeler içinde bulmasını sağlayan, 5 kişilik bir ekip ile geliştirilmiş Micro SaaS platformu.
+                Fotoğrafçıların etkinlik oluşturup dinamik QR kodlar paylaşmasını ve toplu fotoğraf yüklemesini;
+                katılımcıların ise web panel üzerinden selfie/yüz kaydı yaparak kendilerine ait fotoğrafları otomatik
+                olarak filtreleyip görüntülemesini sağlar.
+              </p>
+
+              <div class="tech-tags">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">TailwindCSS</span>
+                <span class="tech-tag">Vite</span>
+                <span class="tech-tag">HTML5/CSS3</span>
+                <span class="tech-tag">face-api.js</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TEKNİK BECERİLER -->
+        <section class="resume-section" id="section-skills">
+          <h2 class="section-title">TEKNİK BECERİLER</h2>
+          <div class="section-content">
+            <div class="skills-grid">
+
+              <div class="skills-category">
+                <h4 class="category-title">WEB &amp; FRONTEND</h4>
+                <div class="skills-tags">
+                  <span class="skill-tag">HTML5</span>
+                  <span class="skill-tag">CSS3</span>
+                  <span class="skill-tag">JavaScript</span>
+                  <span class="skill-tag">React</span>
+                  <span class="skill-tag">Redux Toolkit</span>
+                  <span class="skill-tag">TailwindCSS</span>
+                  <span class="skill-tag">Vite</span>
+                </div>
+              </div>
+
+              <div class="skills-category">
+                <h4 class="category-title">PROGRAMLAMA DİLLERİ</h4>
+                <div class="skills-tags">
+                  <span class="skill-tag">C#</span>
+                  <span class="skill-tag">SQL</span>
+                </div>
+              </div>
+
+              <div class="skills-category">
+                <h4 class="category-title">TASARIM &amp; VİDEO</h4>
+                <div class="skills-tags">
+                  <span class="skill-tag">Adobe Photoshop</span>
+                  <span class="skill-tag">Adobe Premiere Pro</span>
+                  <span class="skill-tag">Adobe Illustrator</span>
+                </div>
+              </div>
+
+              <div class="skills-category">
+                <h4 class="category-title">OFİS PROGRAMLARI &amp; ARAÇLAR</h4>
+                <div class="skills-tags">
+                  <span class="skill-tag">MS Office</span>
+                  <span class="skill-tag">Git</span>
+                  <span class="skill-tag">GitHub</span>
+                  <span class="skill-tag">npm</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- DİLLER -->
+        <section class="resume-section" id="section-languages">
+          <h2 class="section-title">DİLLER</h2>
+          <div class="section-content">
+            <div class="lang-row">
+              <div class="lang-name">Türkçe</div>
+              <div class="lang-progress-bar">
+                <div class="lang-progress" style="width: 100%;"></div>
+              </div>
+              <div class="lang-level">Anadil</div>
+            </div>
+            <div class="lang-row">
+              <div class="lang-name">İngilizce</div>
+              <div class="lang-progress-bar">
+                <div class="lang-progress" style="width: 40%;"></div>
+              </div>
+              <div class="lang-level">Geliştirilebilir (A2/B1)</div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="resume-footer">
+        <hr class="footer-divider">
+        <div class="footer-content">
+          <div class="footer-left">bernanurilbas@gmail.com &bull; İstanbul, TR</div>
+          <div class="footer-right">Temmuz 2026</div>
+        </div>
+      </footer>
+    </div>
+
+  </div>
+</body>
+
+</html>
